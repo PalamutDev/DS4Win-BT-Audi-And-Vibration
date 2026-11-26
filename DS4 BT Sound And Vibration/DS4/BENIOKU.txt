@@ -1,0 +1,59 @@
+DS4 HOPARLÖR - Windows sesini Bluetooth ile DualShock 4 hoparlörüne gönderir
+
+KURULUM
+1. 64 bit Python 3.11 - 3.14 gerekli; 3.15 olmaz (komut: py install 3.14). Zip dosyasini once
+   bir klasore cikar.
+2. Kolu eşleştir: USB kablosunu çıkar, PS + SHARE tuşlarını ışık hızlı yanıp sönene
+   kadar basılı tut; Windows Bluetooth ayarlarından "Wireless Controller" ekle.
+3. Steam veya DS4Windows açık kalabilir; aşağıdaki bölüme bak.
+4. baslat.bat dosyasına çift tıkla. İlk açılışta paketler internetten kurulur.
+
+KULLANIM
+1. Önce "Test sesi": koldan kesik kesik bip duymalısın.
+2. Ses yoksa "Uyumluluk modu"nu sırayla B ve C yapıp tekrar dene.
+   Mod değiştirdikten sonra Durdur -> Test sesi yap.
+3. Test çalışınca Durdur, ardından "Başlat". Bilgisayarda çalan ses koldan gelir.
+
+İPUÇLARI
+- Program seçili aygıtta çalan sesi KOPYALAR; PC hoparlörü de çalmaya devam eder.
+  Ses yalnız koldan gelsin istersen: kullanmadığın bir çıkışı (ör. boş HDMI çıkışı
+  ya da VB-CABLE sanal aygıtı) Windows'ta varsayılan yap, programda onu seç, Yenile.
+  Fiziksel hoparlörü sessize almak bazı sürücülerde yakalanan sesi de kesebilir.
+- Windows varsayılan çıkışını değiştirirsen: Durdur -> Yenile -> Başlat.
+- Ses takılıyorsa kolu PC'ye yaklaştır, diğer Bluetooth cihazlarını kapat,
+  kolu şarj et.
+- Koldaki hoparlör küçük ve monodur; müzikten çok bildirim/efekt için uygundur.
+- USB kabloyla bağlıyken dahili hoparlör bu yöntemle çalışmaz.
+- Klon (orijinal olmayan) kollarda çalışmayabilir.
+- Birlikte kullan seçeneği kapalıyken kolun ışık çubuğu mavi olur.
+
+STEAM İLE BİRLİKTE (deneysel)
+1. Kolu bağla, Steam'i aç, bu programda "Steam / DS4Windows ile birlikte kullan"
+   kutusu işaretli kalsın (varsayılan). Uyumluluk modu A.
+2. "Başlat"a bas, sonra oyunu aç.
+3. Steam kullanırken DS4Windows'a gerek yok; ikisini birden açmak tuşların
+   çift algılanmasına yol açabilir.
+4. Oyun, sesi hangi çıkışa veriyorsa programda o çıkışı yakala.
+
+DS4WINDOWS İLE BİRLİKTE (deneysel)
+Aynı kutu işaretli olsun. Programda kol görünmüyorsa HidHide gizliyordur:
+"HidHide Configuration Client" > Applications bölümüne İKİ dosyayı da ekle:
+  a) bu klasördeki  .venv\Scripts\pythonw.exe
+  b) asıl Python'un pythonw.exe dosyası. Yerini öğrenmek için:
+     py -3 -c "import sys; print(sys.base_prefix)"
+Sonra kolu kapatıp aç ve Yenile'ye bas. (HidHide'ı Steam için kuruluysa da
+aynısı geçerlidir.)
+
+TİTREŞİM
+- Oyunun kendi titreşimi Steam/DS4Windows üzerinden gelir; bunun için
+  "Sese duyarlı titreşim" kutusu KAPALI kalmalı.
+- Titreşimi olmayan oyun, film veya müzikte kutuyu aç.
+- Sürekli titriyorsa "Bas eşiği"ni yükselt; az titriyorsa düşür.
+- İkisi birlikte açıkken motorları aynı anda iki program yönetir: bas geldiğinde
+  oyun titreşimi ezilebilir veya kısa süre kesilebilir.
+
+SORUN OLURSA
+- Titreşim/ışık değişirken ses kesiliyorsa DS4Windows'ta yanıp sönen veya
+  renk değiştiren ışık efektlerini kapat.
+- A modunda ses yoksa C'yi dene. B modunun bazı kollarda tuş girişini
+  kestiği bildirilmiş.

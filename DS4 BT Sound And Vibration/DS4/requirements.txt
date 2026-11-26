@@ -1,0 +1,4 @@
+numpy
+soxr
+hidapi
+PyAudioWPatch
